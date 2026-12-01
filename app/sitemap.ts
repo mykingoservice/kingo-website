@@ -24,6 +24,7 @@ const paths = [
   "/financing/",
   "/hvac-how-to/",
   "/hvac-how-to/ac-capacitor-replacement-pearland-texas/",
+  "/hvac-how-to/dirty-indoor-coil-furnace-airflow/",
   "/hvac-how-to/hot-room-houston-space-saving-duct-transition/",
   "/hvac-how-to/how-to-add-airflow-to-an-extra-room/",
   "/reviews/",
