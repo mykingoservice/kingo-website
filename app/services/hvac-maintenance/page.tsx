@@ -140,6 +140,17 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="home-section">
+        <div className="section-heading">
+          <p className="eyebrow">Kingo HVAC basics</p>
+          <h2>Can a dirty AC coil affect your furnace?</h2>
+          <p>Find out why the indoor coil can restrict airflow even when your air conditioner is off.</p>
+          <Link href="/hvac-how-to/dirty-indoor-coil-furnace-airflow/" className="underline">
+            Read the indoor coil airflow guide
+          </Link>
+        </div>
+      </section>
+
       <section className="final-cta">
         <p className="eyebrow">Need HVAC maintenance?</p>
         <h2>Call now or request service through the booking flow.</h2>
