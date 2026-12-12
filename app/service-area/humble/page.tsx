@@ -64,6 +64,25 @@ export default function Page() {
         </div>
       </section>
 
+      <section
+        id="no-heat-in-humble"
+        aria-labelledby="no-heat-in-humble-heading"
+        className="mt-12 scroll-mt-24 rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8"
+      >
+        <h2 id="no-heat-in-humble-heading" className="text-2xl font-bold tracking-tight text-slate-950">
+          No heat in Humble?
+        </h2>
+        <p className="mt-3 max-w-2xl text-slate-700">
+          If your heater won’t start or the vents are blowing cold air, call Kingo. Tell us what the system is doing and your ZIP code. We’ll confirm availability before you book.
+        </p>
+        <a
+          href={PHONE_HREF}
+          className="mt-5 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-slate-950 px-6 py-3 text-center font-semibold text-white hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-slate-950 sm:w-auto"
+        >
+          Call Kingo for heating repair
+        </a>
+      </section>
+
       <section className="mt-16">
         <h2 className="text-3xl font-bold tracking-tight text-slate-950">
           Heating and cooling services in Humble
