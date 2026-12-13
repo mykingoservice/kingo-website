@@ -12,9 +12,15 @@ export const metadata: Metadata = {
 };
 
 const placements = [
+  { title: "Google Business Profile", url: "https://share.google/iZKem6qLOURKFnFG3" },
+  { title: "Facebook", url: "https://www.facebook.com/mykingoservice/posts/pfbid02j3EiF9jvKcvLFsNJ9n5sEyUt7zxa3MUv4XedXHsahZh9kUnA8wqczrkRid96MDaNl" },
+  { title: "Instagram", url: "https://www.instagram.com/p/Dg3lRCRmrMA/" },
   { title: "YouTube Community", url: "https://www.youtube.com/post/UgkxeVV0YNPtZ09Da29PLyE1-DPodDlTy8qq" },
-  { title: "Nextdoor", url: "https://nextdoor.com/p/6mHm8cdpwJWb" },
   { title: "TikTok", url: "https://www.tiktok.com/@mykingoservice/photo/7718577281601375518" },
+  { title: "Pinterest", url: "https://www.pinterest.com/pin/678214025185311390/" },
+  { title: "LinkedIn", url: "https://www.linkedin.com/feed/update/urn:li:share:7537886511573393408?actorCompanyId=110854105" },
+  { title: "Nextdoor", url: "https://nextdoor.com/p/6mHm8cdpwJWb" },
+  { title: "Houzz", url: "https://www.houzz.com/ideabooks/186180600/list/kingo-services-heating-and-cooling-awards-recognition" },
 ];
 
 export default function Page() {
