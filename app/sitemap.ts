@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+import { AWARDS_PATH } from "./recognitions";
+
 export const dynamic = "force-static";
 
 const siteUrl = "https://www.mykingoservice.com";
@@ -9,6 +11,7 @@ const siteUrl = "https://www.mykingoservice.com";
 const paths = [
   "/",
   "/about/",
+  AWARDS_PATH,
   "/completed-job-pins/",
   "/completed-job-pins/installed-turbo-200-capacitor-splendora-texas/",
   "/completed-job-pins/job-2020/",

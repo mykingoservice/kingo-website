@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { BOOKING_URL, PHONE_HREF } from "@/app/cta-links";
 
+import { AWARDS_PATH } from "@/app/recognitions";
+
 const services = [
   "AC repair for Splendora homes, residential properties, and nearby rural properties.",
   "AC installation and replacement options for aging or underperforming cooling systems.",
@@ -98,6 +100,12 @@ export default function Page() {
           Watch the Splendora Video Pin
         </Link>
       </section>
+
+      <p className="mt-8 text-slate-700">
+        <Link href={AWARDS_PATH} className="font-semibold text-blue-800 underline">
+          See Kingo’s awards and recognition
+        </Link>
+      </p>
 
       <section className="mt-16 rounded-3xl bg-slate-950 p-8 text-white">
         <h2 className="text-3xl font-bold tracking-tight">

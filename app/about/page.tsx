@@ -3,6 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { BOOKING_URL, PHONE_HREF } from "../cta-links";
 
+import { AWARDS_PATH, KINGO_AWARD_LABELS } from "../recognitions";
+
 const siteUrl = "https://www.mykingoservice.com";
 
 const serviceArea = [
@@ -71,6 +73,11 @@ const proofAssetPath =
 
 const internalLinks = [
   {
+    href: AWARDS_PATH,
+    title: "Awards & Recognition",
+    text: "View dated third-party recognition and the original issuer reports.",
+  },
+  {
     href: "/services/",
     title: "Services",
     text: "Review Kingo's heating, cooling, maintenance, installation, and commercial HVAC services.",
@@ -109,6 +116,7 @@ const jsonLd = {
       telephone: "+1-832-517-1464",
       email: "email@mykingoservice.com",
       foundingDate: "2017",
+      award: KINGO_AWARD_LABELS,
       description:
         "Splendora-based HVAC company providing residential and light commercial heating and air conditioning services across nearby Northeast Greater Houston communities.",
       address: {
