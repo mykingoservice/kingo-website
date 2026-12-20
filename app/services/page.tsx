@@ -20,7 +20,7 @@ const services = [
   {
     href: "/services/hvac-maintenance",
     title: "HVAC Maintenance",
-    text: "Seasonal service visits to help reduce breakdowns, catch wear early, and keep equipment on track.",
+    text: "Seasonal service visits for A/C and heating systems to help reduce breakdowns, catch wear early, and keep equipment on track.",
   },
   {
     href: "/services/ac-installation",
