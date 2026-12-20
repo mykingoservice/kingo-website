@@ -3,7 +3,7 @@ import { BOOKING_URL, PHONE_HREF } from "../cta-links";
 const contactOptions = [
   {
     title: "Call Kingo Services",
-    text: "Use the main phone line for HVAC service questions, urgent comfort concerns, and scheduling direction.",
+    text: "Open 24 hours. Use the main phone line for HVAC service questions, urgent comfort concerns, and scheduling direction.",
   },
   {
     title: "Request service online",
