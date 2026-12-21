@@ -216,6 +216,7 @@ export default function RootLayout({
             <LeadClickTracking />
           </>
         )}
+        <script src="//code.tidio.co/tappquiwwoknanm1nqq2flhdaxltvbg7.js" async></script>      
       </body>
     </html>
   );
