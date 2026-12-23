@@ -6,7 +6,7 @@ export default function ServiceM8Feedback() {
   useEffect(() => {
     const script = document.createElement("script");
     script.id = "servicem8-wjs";
-    script.src = "https://platform.servicem8.com/widgets/customer-feedback/c0ec855b-bddf-4571-9832-41463fd069cb/widget.js";
+    script.src = "https://platform.servicem8.com/widgets/customer-feedback/c0ec855b-bddf-4571-9032-41463fd069cb/widget.js";
     document.body.appendChild(script);
     return () => script.remove();
   }, []);
