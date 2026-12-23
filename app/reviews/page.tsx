@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BOOKING_URL, PHONE_HREF } from "../cta-links";
+import ServiceM8Feedback from "./ServiceM8Feedback";
 
 export const metadata: Metadata = {
   title: "Kingo HVAC Reviews and Job Proof",
@@ -114,7 +115,8 @@ export default function Page() {
           </a>
         </div>
       </section>
-
+      <ServiceM8Feedback />
+      
       <section className="home-section">
         <div className="section-heading">
           <p className="eyebrow">Pinned reviews</p>
